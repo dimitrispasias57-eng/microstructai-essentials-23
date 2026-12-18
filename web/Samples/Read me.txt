@@ -1,0 +1,55 @@
+MICROSTRUCTAI ESSENTIALS    |    Sample library
+
+Start with Cell-X100.png. The app includes one-click versions of every example.
+These files are for teaching and software checks. They do not establish clinical accuracy.
+
+1   SINGLE CELL
+Cell-X100.png is a near-round example. Compare its outline with the elongated Cell-X010.png.
+The eight Cell PNGs are native 96 by 96 pixel grayscale crops. They come from the original public microscope fields, with the selected cell centred. No scaling was applied. These wider crops differ from the small DPC archive images with matching case codes.
+Look for missing tips and any overlap with another cell before using a measurement.
+
+Source: Shrestha, Li, Prakash, Merkeley, Kapoor, Pande and Stoeber, erythroSight (2024), FRDR.
+https://doi.org/10.20383/103.0916
+Licensed CC BY 4.0, https://creativecommons.org/licenses/by/4.0/
+Changes include centre cropping, grayscale storage of identical channels and anonymous filenames.
+These are examples, not human-drawn references or independent validation data.
+
+2   RECORDING
+Clustering.mp4 is a computer-generated example with 24 frames at 3 frames per second.
+Watch the discs come together. Compare early and late highlighted spaces.
+The recording is synthetic. It has no biological meaning or camera calibration.
+A missing aggregation score demonstrates the quality checks.
+
+3   STRUCTURE
+Particles.png has seven dark shapes on a light background. Choose Dark.
+Fibres.png contains bright intersecting lines. Choose Light.
+The lines can form one connected region even though many individual lines are visible.
+Both images were generated for practice.
+
+4   MASK COMPARISON
+Use Prediction.png as the proposed mask and Reference.png as the reference.
+The white ovals are intentionally offset. Expect about 87 percent Dice overlap.
+Both are synthetic. Look for extra pixels on the right and missed pixels on the left.
+
+5   ESSENTIALS 2.0
+Gaps.mp4 is a second synthetic recording (12 frames at 1 fps). Bright patches are generated patterns for testing the aggregation indices. Gaps.png is a still.
+Track contains 16 simulated masks of one ellipse at 1 fps. Select all T00 through T15 for dynamic shape. These images carry no known force or stiffness.
+Positive and Control are two simulated calibration sequences at 1 fps. Use 2 candidates to reproduce the demonstration. Never apply demonstration settings to a real camera.
+Grid.png is a drawn ruler. Scale.csv shows four ruler measurements at 0.5 micrometres per pixel. Real scale requires measurements of a stage micrometer on the actual setup.
+Flat.png is a uniform image that should fail the contrast check. Try Fibres.png as a comparison.
+Timing.csv is a constructed index with a documented initial baseline and onset at 5 seconds. Valid is 1 for included observations and 0 for rejected observations.
+All files added for 2.0 are synthetic. They are for teaching and software testing only.
+
+IMAGE UPLOADS IN ESSENTIALS 2.2
+Choose Original image or sequence. For RBC aggregation select one PNG from GapsFrames, then try all 12 at 1 fps. These are decoded from Gaps.mp4.
+For Dynamic deformation select one PNG from CellFrames, then all 16 at 1 fps. Choose Light cell on dark. Inspect every outline before accepting. These artificial intensity images come from the Track masks with added blur and noise.
+Single images give shape or gap measurements only.
+
+MASK EDITOR AND TRACKING
+CellField.png shows eight simulated dark discs. Choose RBC aggregation and Cell detection, then Dark cells. Inspect and adjust the selection. CellField.mp4 brings the same discs together at 2 fps. Touching discs can merge into one region.
+MovingCell.mp4 shows a synthetic bright target moving right near a second object at 2 fps. Choose Dynamic deformation and Light cells. The target begins near the middle. Confirm its identity through all 12 frames.
+These examples test software only. They are not reference measurements of aggregation or material properties.
+
+TOUCHING CELLS
+Under RBC aggregation, select Aggregates. Try Groups.mp4 or the 12 numbered PNGs from Groups at 2 fps. Use dark cells, raw grayscale, 100% field, diameter 28 px. Nine synthetic discs form pairs, then triplets, then separate. Expected.csv contains the designed counts. Cell contact in an image cannot establish biological adhesion.
+Choose Field texture to inspect unresolved recordings without assigning cell identities. For example, try Gaps.mp4. For the gap and aggregate tools the Image processing menu explains the input choices.
